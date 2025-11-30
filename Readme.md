@@ -11,7 +11,7 @@
 
 - 💬 Ask me about **AWS, Elasticsearch, csharp, TypeScript or JavaScript, Angular or React or python**
 
-- 📫 How to reach me **orifjon9@gmail.com**
+- 📫 How to reach me **https://orifjon.me** or **orifjon.narkulov@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
